@@ -34,9 +34,9 @@
       },
       "nanoFramework.System.IO.FileSystem": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.36, 2.0.0-preview.36]",
-        "resolved": "2.0.0-preview.36",
-        "contentHash": "in12bEAW/Kjt7hf1+7J8xm88LWaQaSEzsSFxlhswy430sAPDGqhEHHvTED07wrBiuuxse0QJmJ63OCk1qHC1oQ=="
+        "requested": "[2.0.0-preview.37, 2.0.0-preview.37]",
+        "resolved": "2.0.0-preview.37",
+        "contentHash": "wXJ6mquLQY7Y1tpXHwQ2iSVwzg98X4JHy3Rlq0c7LcDFa0Gv3xpeg7yaB7MyirnG7C8CuZ+RE13sP9OCLXOjlA=="
       },
       "nanoFramework.System.IO.Streams": {
         "type": "Direct",
