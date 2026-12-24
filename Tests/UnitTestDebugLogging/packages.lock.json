@@ -28,15 +28,15 @@
       },
       "nanoFramework.System.IO.FileSystem": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.37, 2.0.0-preview.37]",
-        "resolved": "2.0.0-preview.37",
-        "contentHash": "wXJ6mquLQY7Y1tpXHwQ2iSVwzg98X4JHy3Rlq0c7LcDFa0Gv3xpeg7yaB7MyirnG7C8CuZ+RE13sP9OCLXOjlA=="
+        "requested": "[2.0.0-preview.38, 2.0.0-preview.38]",
+        "resolved": "2.0.0-preview.38",
+        "contentHash": "RGZdcm5aU7be4zYybatpHMZbq71KckrCpng8Dx+2js3Csh3dRQUU/xIVLxAy2YlW9PZ9yhh/LMEwkqejl490UQ=="
       },
       "nanoFramework.System.IO.Ports": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.49, 2.0.0-preview.49]",
-        "resolved": "2.0.0-preview.49",
-        "contentHash": "LT/6rPT5+QvQol742sODNrpJfXNY3l3+wULXowwtRMbpKzbYvNIFurTiQ0JipxAVyud/iZlj+wNXA2fLRY1dAQ=="
+        "requested": "[2.0.0-preview.51, 2.0.0-preview.51]",
+        "resolved": "2.0.0-preview.51",
+        "contentHash": "iCfh4zVDyUrhcmVovDIk9UpB1mjkvjio8qvqBtTjMYhBH5B6y8v0vphDZex/eWKu5733XCDnAv44Z71kFx8jyg=="
       },
       "nanoFramework.System.IO.Streams": {
         "type": "Direct",
