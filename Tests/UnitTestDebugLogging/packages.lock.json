@@ -34,9 +34,9 @@
       },
       "nanoFramework.System.IO.Ports": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.52, 2.0.0-preview.52]",
-        "resolved": "2.0.0-preview.52",
-        "contentHash": "c5hRiBBxwoWvj3en1xDWleImS2WQ9By+sFlPoJ/FPFgCT/e0mNiIpEJbzwurrfzGngQu4W9OQSYxdZsq5k9t5g=="
+        "requested": "[2.0.0-preview.53, 2.0.0-preview.53]",
+        "resolved": "2.0.0-preview.53",
+        "contentHash": "Ne42PFj/qU9iMMIaKo8pVdSdFBDLsCavU1moOsz1WpDnOTOpYpahM6DIERr6UkTP1jdAxTA32NA7qu6Q83KnSw=="
       },
       "nanoFramework.System.IO.Streams": {
         "type": "Direct",
