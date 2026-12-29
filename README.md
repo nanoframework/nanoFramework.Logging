@@ -191,7 +191,7 @@ LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetMethod("MessageFormat
 
 public class MyFormatter
 {        
-    public string MessageFormatterStatic(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
+    public static string MessageFormatterStatic(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
     {
         string logstr = string.Empty;
         switch (logLevel)

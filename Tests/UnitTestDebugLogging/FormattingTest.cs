@@ -69,7 +69,7 @@ namespace UnitTestDebugLogging
         public string MessageFormatter(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
             => MessageFormatterStatic(className, logLevel, eventId, state, exception);
 
-        public string MessageFormatterStatic(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
+        public static string MessageFormatterStatic(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
         {
             string logstr = string.Empty;
             switch (logLevel)
@@ -105,7 +105,7 @@ namespace UnitTestDebugLogging
             return msg;
         }
 
-        public string MessageFormatterSimple(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
+        public static string MessageFormatterSimple(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
         {
             string msg = $"[{className}] {logLevel}-{state}";
             if (exception != null)
