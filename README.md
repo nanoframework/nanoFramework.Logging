@@ -187,7 +187,7 @@ public interface IMessageFormatter
 To setup the formatting, just use the following line. The type of the class containing the function and the exact name of the function are required.
 
 ```csharp
-LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetType().GetMethod("MessageFormatterStatic");
+LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetMethod("MessageFormatterStatic");
 
 public class MyFormatter
 {        

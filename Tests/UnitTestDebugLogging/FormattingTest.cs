@@ -21,7 +21,7 @@ namespace UnitTestDebugLogging
         public void SteupFormattingTest()
         {
             _logger = new DebugLogger(nameof(FormattingTest));
-            LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetType().GetMethod("MessageFormatterStatic");
+            LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetMethod("MessageFormatterStatic");
             Debug.WriteLine($"{LoggerExtensions.MessageFormatter.Name}");
             _logger.MinLogLevel = LogLevel.Trace;
         }
@@ -42,7 +42,7 @@ namespace UnitTestDebugLogging
         [TestMethod]
         public void TestFormattingSimple()
         {
-            LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetType().GetMethod("MessageFormatterSimple");            
+            LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetMethod("MessageFormatterSimple");            
             LogAll();
         }
 
