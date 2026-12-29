@@ -21,7 +21,7 @@ namespace UnitTestDebugLogging
         public void SteupFormattingTest()
         {
             _logger = new DebugLogger(nameof(FormattingTest));
-            LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetType().GetMethod("MessageFormatterStatic");
+            LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetMethod("MessageFormatterStatic");
             Debug.WriteLine($"{LoggerExtensions.MessageFormatter.Name}");
             _logger.MinLogLevel = LogLevel.Trace;
         }
@@ -42,7 +42,7 @@ namespace UnitTestDebugLogging
         [TestMethod]
         public void TestFormattingSimple()
         {
-            LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetType().GetMethod("MessageFormatterSimple");            
+            LoggerExtensions.MessageFormatter = typeof(MyFormatter).GetMethod("MessageFormatterSimple");            
             LogAll();
         }
 
@@ -69,7 +69,7 @@ namespace UnitTestDebugLogging
         public string MessageFormatter(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
             => MessageFormatterStatic(className, logLevel, eventId, state, exception);
 
-        public string MessageFormatterStatic(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
+        public static string MessageFormatterStatic(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
         {
             string logstr = string.Empty;
             switch (logLevel)
@@ -105,7 +105,7 @@ namespace UnitTestDebugLogging
             return msg;
         }
 
-        public string MessageFormatterSimple(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
+        public static string MessageFormatterSimple(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
         {
             string msg = $"[{className}] {logLevel}-{state}";
             if (exception != null)
